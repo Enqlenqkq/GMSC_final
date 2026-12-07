@@ -1,0 +1,59 @@
+{
+  "n_rows": 150000,
+  "n_cols": 9,
+  "n_good": 139974,
+  "n_bad": 10026,
+  "bad_pct": 6.684,
+  "good_pct": 93.316,
+  "imbalance_ratio": 13.9611,
+  "missing_values": 0,
+  "forensics": {
+    "monthly_income_6638": {
+      "count": 16634,
+      "default_rate": 0.0829,
+      "age_min": 21,
+      "age_max": 67,
+      "age_mean": 45.35,
+      "debt_ratio_median": 1467.0
+    },
+    "monthly_income_6746": {
+      "count": 13103,
+      "default_rate": 0.0221,
+      "age_min": 33,
+      "age_max": 109,
+      "age_mean": 70.34,
+      "debt_ratio_median": 727.0
+    },
+    "monthly_income_zero": {
+      "count": 1634,
+      "default_rate": 0.0404,
+      "debt_ratio_median": 930.0
+    },
+    "debt_ratio_gt1_count": 35137,
+    "debt_ratio_gt100_count": 24380,
+    "delinq_segment_clean": {
+      "count": 119637,
+      "default_rate": 0.0273
+    },
+    "delinq_segment_30_59": {
+      "count": 23982,
+      "default_rate": 0.2079
+    },
+    "delinq_segment_60plus_hidden": {
+      "count": 6381,
+      "default_rate": 0.2785
+    },
+    "bureau_codes_96_98": {
+      "count": 269,
+      "default_rate": 0.5465
+    },
+    "rev_util_1_to_2": {
+      "count": 2950,
+      "default_rate": 0.401
+    },
+    "rev_util_gt10": {
+      "count": 241,
+      "default_rate": 0.0705
+    }
+  }
+}

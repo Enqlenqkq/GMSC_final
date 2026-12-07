@@ -1,0 +1,124 @@
+{
+  "train_samples": 120000,
+  "holdout_samples": 30000,
+  "p5_features": 19,
+  "full_vnote_plus_features": 23,
+  "preprocessor": {
+    "file": "vnote_plus_preprocessor.joblib",
+    "size_kb": 48.24
+  },
+  "models": {
+    "HistGB": {
+      "file": "vnote_plus_histgb_classifier.joblib",
+      "size_kb": 176.49,
+      "calibrated_threshold": 0.2,
+      "runtime_sec": 1.0,
+      "holdout_metrics": {
+        "AUROC": 0.859396,
+        "PR_AUC": 0.352416,
+        "KS": 0.57593,
+        "F1_at_05": 0.150649,
+        "F1_at_Opt": 0.419401,
+        "MCC_at_Opt": 0.377067,
+        "Brier": 0.050949
+      }
+    },
+    "HistGB_Balanced": {
+      "file": "vnote_plus_histgb_balanced_weight.joblib",
+      "size_kb": 177.64,
+      "calibrated_threshold": 0.75,
+      "runtime_sec": 5.6,
+      "holdout_metrics": {
+        "AUROC": 0.859714,
+        "PR_AUC": 0.352173,
+        "KS": 0.575529,
+        "F1_at_05": 0.326627,
+        "F1_at_Opt": 0.417828,
+        "MCC_at_Opt": 0.376709,
+        "Brier": 0.148646
+      }
+    },
+    "RF": {
+      "file": "vnote_plus_random_forest.joblib",
+      "size_kb": 14552.32,
+      "calibrated_threshold": 0.2,
+      "runtime_sec": 4.98,
+      "holdout_metrics": {
+        "AUROC": 0.857608,
+        "PR_AUC": 0.353061,
+        "KS": 0.567926,
+        "F1_at_05": 0.15544,
+        "F1_at_Opt": 0.413849,
+        "MCC_at_Opt": 0.371315,
+        "Brier": 0.051066
+      }
+    },
+    "ET": {
+      "file": "vnote_plus_extra_trees.joblib",
+      "size_kb": 13976.15,
+      "calibrated_threshold": 0.19,
+      "runtime_sec": 1.83,
+      "holdout_metrics": {
+        "AUROC": 0.857118,
+        "PR_AUC": 0.348852,
+        "KS": 0.566476,
+        "F1_at_05": 0.132509,
+        "F1_at_Opt": 0.411339,
+        "MCC_at_Opt": 0.36963,
+        "Brier": 0.051155
+      }
+    },
+    "GB": {
+      "file": "vnote_plus_gradient_boosting.joblib",
+      "size_kb": 135.22,
+      "calibrated_threshold": 0.18,
+      "runtime_sec": 92.09,
+      "holdout_metrics": {
+        "AUROC": 0.858685,
+        "PR_AUC": 0.358006,
+        "KS": 0.571195,
+        "F1_at_05": 0.167233,
+        "F1_at_Opt": 0.420725,
+        "MCC_at_Opt": 0.380309,
+        "Brier": 0.050884
+      }
+    },
+    "LR": {
+      "file": "vnote_plus_logistic_regression.joblib",
+      "size_kb": 1.09,
+      "calibrated_threshold": 0.21,
+      "runtime_sec": 3.15,
+      "holdout_metrics": {
+        "AUROC": 0.852823,
+        "PR_AUC": 0.341129,
+        "KS": 0.553476,
+        "F1_at_05": 0.152405,
+        "F1_at_Opt": 0.417661,
+        "MCC_at_Opt": 0.374419,
+        "Brier": 0.051412
+      }
+    },
+    "StackingEnsembleBundle": {
+      "file": "vnote_plus_stacking_ensemble_bundle.joblib",
+      "size_kb": 29183.16,
+      "calibrated_threshold": 0.11,
+      "meta_weights": {
+        "RF": 1.6187,
+        "ET": 2.2201,
+        "GB": 0.5693,
+        "HistGB": 1.3141,
+        "DeepMLP": 2.6101
+      },
+      "holdout_metrics": {
+        "AUROC": 0.860037,
+        "PR_AUC": 0.354313,
+        "KS": 0.572842,
+        "F1_at_05": 0.239415,
+        "F1_at_Opt": 0.415796,
+        "MCC_at_Opt": 0.375066,
+        "Brier": 0.052214
+      }
+    }
+  },
+  "total_export_time_sec": 144.87
+}

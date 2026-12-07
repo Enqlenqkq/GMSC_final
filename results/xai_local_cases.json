@@ -1,0 +1,96 @@
+{
+  "Case_A_LowRisk_NonDefault": {
+    "actual_target": 0,
+    "base_probability": 0.0636,
+    "predicted_probability": 0.0309,
+    "top_contributions": [
+      {
+        "feature": "NSA_en2",
+        "feature_value": -1.0846,
+        "shapley_impact": -0.0172
+      },
+      {
+        "feature": "Age",
+        "feature_value": 78.0,
+        "shapley_impact": -0.0159
+      },
+      {
+        "feature": "High_Util_x_Delinq",
+        "feature_value": 0.0,
+        "shapley_impact": -0.0104
+      },
+      {
+        "feature": "True_DebtRatio_Est",
+        "feature_value": 0.8735,
+        "shapley_impact": 0.0085
+      },
+      {
+        "feature": "RevUtil_Clipped",
+        "feature_value": 0.4542,
+        "shapley_impact": 0.0046
+      },
+      {
+        "feature": "Delinq_Intensity_Score",
+        "feature_value": 0.0,
+        "shapley_impact": -0.0039
+      },
+      {
+        "feature": "Log1p_MonthlyIncome",
+        "feature_value": 7.7411,
+        "shapley_impact": -0.0029
+      },
+      {
+        "feature": "VAE_z2",
+        "feature_value": 0.1993,
+        "shapley_impact": 0.0028
+      }
+    ]
+  },
+  "Case_B_HighRisk_Default": {
+    "actual_target": 1,
+    "base_probability": 0.0636,
+    "predicted_probability": 0.6264,
+    "top_contributions": [
+      {
+        "feature": "High_Util_x_Delinq",
+        "feature_value": 1.0,
+        "shapley_impact": 0.1707
+      },
+      {
+        "feature": "NSA_en2",
+        "feature_value": 0.2433,
+        "shapley_impact": 0.101
+      },
+      {
+        "feature": "PastDue_30_59_Clean",
+        "feature_value": 13.0,
+        "shapley_impact": 0.0823
+      },
+      {
+        "feature": "RevUtil_Clipped",
+        "feature_value": 1.0,
+        "shapley_impact": 0.0574
+      },
+      {
+        "feature": "Delinq_Intensity_Score",
+        "feature_value": 3.6391,
+        "shapley_impact": 0.0508
+      },
+      {
+        "feature": "VAE_z2",
+        "feature_value": 1.3628,
+        "shapley_impact": 0.0431
+      },
+      {
+        "feature": "Log1p_DebtRatio",
+        "feature_value": 3.091,
+        "shapley_impact": 0.0227
+      },
+      {
+        "feature": "NSA_en1",
+        "feature_value": -0.182,
+        "shapley_impact": 0.0101
+      }
+    ]
+  }
+}
